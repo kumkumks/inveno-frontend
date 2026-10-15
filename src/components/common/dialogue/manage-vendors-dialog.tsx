@@ -9,10 +9,10 @@ import {
   DialogHeader,
   DialogTitle,
 } from '@/components/ui/dialog'
-import { AddVendorDialog } from '@/components/common/add-vendor-dialog'
-import { ConfirmDeleteDialog } from '@/components/common/confirm-delete-dialog'
-import { InlineStatus } from '@/components/common/inline-status'
-import { PermissionNotice } from '@/components/common/permission-notice'
+import { AddVendorDialog } from '@/components/common/dialogue/add-vendor-dialog'
+import { ConfirmDeleteDialog } from '@/components/common/dialogue/confirm-delete-dialog'
+import { InlineStatus } from '@/components/common/feedback/inline-status'
+import { PermissionNotice } from '@/components/common/feedback/permission-notice'
 import { useAsyncResource } from '@/hooks/use-async-resource'
 import { formatApiError, isPermissionError } from '@/lib/errors'
 import type { Vendor } from '@/lib/types'

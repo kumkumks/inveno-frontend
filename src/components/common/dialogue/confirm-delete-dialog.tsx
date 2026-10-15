@@ -10,8 +10,8 @@ import {
   DialogHeader,
   DialogTitle,
 } from '@/components/ui/dialog'
-import { InlineStatus } from '@/components/common/inline-status'
-import { PermissionNotice } from '@/components/common/permission-notice'
+import { InlineStatus } from '@/components/common/feedback/inline-status'
+import { PermissionNotice } from '@/components/common/feedback/permission-notice'
 import { formatApiError, isPermissionError } from '@/lib/errors'
 
 export function ConfirmDeleteDialog({

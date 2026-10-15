@@ -5,7 +5,7 @@ import {
   DialogHeader,
   DialogTitle,
 } from '@/components/ui/dialog'
-import { ItemForm } from '@/components/common/item-form'
+import { ItemForm } from '@/components/common/form/item-form'
 import { namedSlug, toDateInputValue } from '@/lib/format'
 import type { ItemDetail, UpdateItemPayload } from '@/lib/types'
 import { updateItem } from '@/services/items'

@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react'
 import { Controller, useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
-import { AddVendorDialog } from '@/components/common/add-vendor-dialog'
-import { FormField } from '@/components/common/form-field'
-import { InlineStatus } from '@/components/common/inline-status'
-import { PermissionNotice } from '@/components/common/permission-notice'
+import { AddVendorDialog } from '@/components/common/dialogue/add-vendor-dialog'
+import { FormField } from '@/components/common/form/form-field'
+import { InlineStatus } from '@/components/common/feedback/inline-status'
+import { PermissionNotice } from '@/components/common/feedback/permission-notice'
 import { Button } from '@/components/ui/button'
 import {
   Dialog,

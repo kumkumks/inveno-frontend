@@ -1,6 +1,6 @@
 import React from 'react'
-import Logo from '../../assets/logo.png'
-import profile from '../../assets/login-img.svg'
+import Logo from '../../../assets/logo.png'
+import profile from '../../../assets/login-img.svg'
 import { LogOut, Menu, UserRound } from 'lucide-react'
 import { useAuth } from '@/components/auth-provider'
 import {

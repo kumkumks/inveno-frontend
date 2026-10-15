@@ -11,9 +11,9 @@ import {
   DialogHeader,
   DialogTitle,
 } from '@/components/ui/dialog'
-import { ManageVendorsDialog } from '@/components/common/manage-vendors-dialog'
-import { InlineStatus } from '@/components/common/inline-status'
-import { PermissionNotice } from '@/components/common/permission-notice'
+import { ManageVendorsDialog } from '@/components/common/dialogue/manage-vendors-dialog'
+import { InlineStatus } from '@/components/common/feedback/inline-status'
+import { PermissionNotice } from '@/components/common/feedback/permission-notice'
 import { useAsyncResource } from '@/hooks/use-async-resource'
 import { formatApiError, isPermissionError } from '@/lib/errors'
 import { rfqFormSchema, type RfqForm } from '@/lib/schemas/purchase'

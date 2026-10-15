@@ -1,4 +1,4 @@
-import { ConfirmDeleteDialog } from '@/components/common/confirm-delete-dialog'
+import { ConfirmDeleteDialog } from '@/components/common/dialogue/confirm-delete-dialog'
 import { deleteItem, deleteItemPhoto } from '@/services/items'
 
 export function ItemDeleteDialog({

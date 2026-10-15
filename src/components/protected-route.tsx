@@ -1,7 +1,7 @@
 import { Navigate, Outlet, useLocation } from 'react-router-dom';
 import { useAuth } from './auth-provider';
 import type { UserType } from '@/lib/types';
-import { FullScreenStatus } from '@/components/common/full-screen-status';
+import { FullScreenStatus } from '@/components/common/feedback/full-screen-status';
 
 const ORG_ROLES: UserType[] = [
   'central_admin',

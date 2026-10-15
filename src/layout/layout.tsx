@@ -1,6 +1,6 @@
 import React from 'react'
 import { ChevronDown } from 'lucide-react'
-import Navbar from '../components/common/navbar'
+import Navbar from '../components/common/layout/navbar'
 import { 
   Sidebar, 
   SidebarProvider, 
