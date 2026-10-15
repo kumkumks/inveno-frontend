@@ -16,6 +16,7 @@ import Purchase_edit from '@/pages/purchase/purchase-edit'
 import RequestQuotes from '@/pages/request-quotes/request-qoutes'
 import RequestQuotesAward from '@/pages/request-quotes/request-quotes-award'
 import RequestQuotesList from '@/pages/request-quotes/request-quotes-list'
+import PurchaseOrderPage from '@/pages/request-quotes/purchase-order'
 
 const App = () => {
   return (
@@ -36,6 +37,7 @@ const App = () => {
           <Route path='/purchase-requests/:slug/edit' element={<Purchase_edit/>} />
           <Route path='/purchase-requests/:slug/quotes' element={<RequestQuotes/>} />
           <Route path='/purchase-requests/:slug/quotes/award' element={<RequestQuotesAward/>} />
+          <Route path='/purchase-requests/:slug/quotes/orders' element={<PurchaseOrderPage/>} />
           <Route path='/request-quotes' element={<RequestQuotesList/>} />
         </Route>
       </Route>
