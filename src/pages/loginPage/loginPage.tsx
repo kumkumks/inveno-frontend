@@ -9,8 +9,8 @@ import { zodResolver } from '@hookform/resolvers/zod'
 import { useForm } from 'react-hook-form'
 import { isAxiosError } from 'axios'
 import { fieldMessage, formatApiError } from '@/lib/errors'
-import { FormField } from '@/components/common/form-field'
-import { FullScreenStatus } from '@/components/common/full-screen-status'
+import { FormField } from '@/components/common/form/form-field'
+import { FullScreenStatus } from '@/components/common/feedback/full-screen-status'
 
 type LoginForm = z.infer<typeof LoginSchema>
 

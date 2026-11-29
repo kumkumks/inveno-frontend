@@ -1,8 +1,8 @@
 import { useNavigate } from 'react-router-dom'
 import { ArrowLeft } from 'lucide-react'
 import { Button } from '@/components/ui/button'
-import { PageShell, PageTitle } from '@/components/common/page-shell'
-import { PurchaseForm, purchaseFormValues } from '@/components/common/purchase-form'
+import { PageShell, PageTitle } from '@/components/common/shared/page-shell'
+import { PurchaseForm, purchaseFormValues } from '@/components/common/form/purchase-form'
 import { createPurchaseRequest } from '@/services/purchase'
 
 const Purchase_add = () => {

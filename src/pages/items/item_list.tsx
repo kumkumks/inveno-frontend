@@ -6,11 +6,11 @@ import { useAsyncResource } from '@/hooks/use-async-resource'
 import { isPermissionError } from '@/lib/errors'
 import { formatDate, formatStockQuantity } from '@/lib/format'
 import { listItems } from '@/services/items'
-import { AuthImage } from '@/components/common/auth-image'
-import { InlineStatus } from '@/components/common/inline-status'
-import { ListSearch, SortableHead, tableHeadClass } from '@/components/common/list-table'
-import { PageShell, PageTitle } from '@/components/common/page-shell'
-import { PermissionNotice } from '@/components/common/permission-notice'
+import { AuthImage } from '@/components/common/shared/auth-image'
+import { InlineStatus } from '@/components/common/feedback/inline-status'
+import { ListSearch, SortableHead, tableHeadClass } from '@/components/common/shared/list-table'
+import { PageShell, PageTitle } from '@/components/common/shared/page-shell'
+import { PermissionNotice } from '@/components/common/feedback/permission-notice'
 
 const Item_list = () => {
   const { data: itemList = [], error, loading } = useAsyncResource(listItems, [])

@@ -7,8 +7,8 @@ import { Card, CardHeader, CardTitle, CardFooter } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 import { MapPin, Calendar, ArrowRight } from 'lucide-react'
 import { useAuth } from '@/components/auth-provider'
-import Statscard, { type StatsData } from '@/components/common/statscard'
-import { PageShell } from '@/components/common/page-shell'
+import Statscard, { type StatsData } from '@/components/common/shared/statscard'
+import { PageShell } from '@/components/common/shared/page-shell'
 import { formatDate } from '@/lib/format'
 
 const Dashboard = () => {

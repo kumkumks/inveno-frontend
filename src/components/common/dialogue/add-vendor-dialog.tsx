@@ -11,9 +11,9 @@ import {
   DialogTitle,
 } from '@/components/ui/dialog'
 import { Input } from '@/components/ui/input'
-import { FormField } from '@/components/common/form-field'
-import { InlineStatus } from '@/components/common/inline-status'
-import { PermissionNotice } from '@/components/common/permission-notice'
+import { FormField } from '@/components/common/form/form-field'
+import { InlineStatus } from '@/components/common/feedback/inline-status'
+import { PermissionNotice } from '@/components/common/feedback/permission-notice'
 import { formatApiError, isPermissionError } from '@/lib/errors'
 import { emptyVendorForm, vendorFormSchema, type VendorForm } from '@/lib/schemas/vendor'
 import type { Vendor } from '@/lib/types'

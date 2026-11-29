@@ -11,8 +11,8 @@ import {
 } from '@/components/ui/dialog'
 import { Input } from '@/components/ui/input'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select'
-import { FormField } from '@/components/common/form-field'
-import { InlineStatus } from '@/components/common/inline-status'
+import { FormField } from '@/components/common/form/form-field'
+import { InlineStatus } from '@/components/common/feedback/inline-status'
 import { purchaseLineFormSchema, SELECT_NONE, type PurchaseLineForm } from '@/lib/schemas/purchase'
 import type { Item } from '@/lib/types'
 

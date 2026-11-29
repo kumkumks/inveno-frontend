@@ -8,7 +8,7 @@ import { z } from 'zod'
 import { isAxiosError } from 'axios'
 import { fieldMessage, formatApiError } from '@/lib/errors'
 import { setPassword } from '@/services/auth'
-import { FormField } from '@/components/common/form-field'
+import { FormField } from '@/components/common/form/form-field'
 
 type FormData = z.infer<typeof newPasswordSchema>
 

@@ -3,13 +3,13 @@ import { useNavigate, useParams } from 'react-router-dom'
 import { ArrowDownLeft, ArrowLeft, ArrowUpRight, ChevronDown, Pencil, Plus, Trash2 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
-import { AuthImage } from '@/components/common/auth-image'
-import { InlineStatus } from '@/components/common/inline-status'
-import { ItemDeleteDialog } from '@/components/common/item-delete-dialog'
-import { ItemEditDialog } from '@/components/common/item-edit-dialog'
-import { PageShell } from '@/components/common/page-shell'
-import { PermissionNotice } from '@/components/common/permission-notice'
-import Statscard, { type StatsData } from '@/components/common/statscard'
+import { AuthImage } from '@/components/common/shared/auth-image'
+import { InlineStatus } from '@/components/common/feedback/inline-status'
+import { ItemDeleteDialog } from '@/components/common/dialogue/item-delete-dialog'
+import { ItemEditDialog } from '@/components/common/dialogue/item-edit-dialog'
+import { PageShell } from '@/components/common/shared/page-shell'
+import { PermissionNotice } from '@/components/common/feedback/permission-notice'
+import Statscard, { type StatsData } from '@/components/common/shared/statscard'
 import { useAsyncResource } from '@/hooks/use-async-resource'
 import { formatApiError, isPermissionError } from '@/lib/errors'
 import { displayNamedValue, formatDate, formatQuantity } from '@/lib/format'
@@ -26,7 +26,7 @@ function actionStyle(kind: ItemActivityKind) {
         return { label: 'Item edit', pill: 'bg-neutral-900 text-white', Icon: Pencil }
     }
     return { label: 'Incoming', pill: 'bg-[#e7f6e4] text-[#3d9a4a]', Icon: ArrowDownLeft }
-}
+} 
 
 const Item_detail = () => {
     const { slug } = useParams()

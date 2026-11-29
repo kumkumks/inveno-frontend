@@ -5,7 +5,7 @@ import HeroSection from './section/heroSection';
 import FeatureSection from './section/featureSection';
 import PropositionSection from './section/propositionSection';
 import CtaSection from './section/ctaSection';
-import Footer from '@/components/common/footer';
+import Footer from '@/components/common/layout/footer';
 
 const Landingpage = () => {
     const { error } = useHealth();

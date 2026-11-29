@@ -1,6 +1,6 @@
 import { useNavigate } from 'react-router-dom'
-import { emptyItemFormValues, ItemForm } from '@/components/common/item-form'
-import { PageShell, PageTitle } from '@/components/common/page-shell'
+import { emptyItemFormValues, ItemForm } from '@/components/common/form/item-form'
+import { PageShell, PageTitle } from '@/components/common/shared/page-shell'
 import { createItem } from '@/services/items'
 import { Button } from '@/components/ui/button'
 import { ArrowLeft } from 'lucide-react'
