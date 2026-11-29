@@ -1,4 +1,4 @@
-import { ClipboardList, Home, MapPin, Package, Users, Warehouse, type LucideIcon } from 'lucide-react'
+import { Package, Share2, ShoppingCart, User, Users, Warehouse, type LucideIcon } from 'lucide-react'
 
 export type SidebarChild = {
   key: string
@@ -21,16 +21,15 @@ const isPurchaseListPath = (pathname: string) =>
   pathname === '/purchase-add' ||
   (pathname.startsWith('/purchase-requests/') && !pathname.includes('/quotes'))
 
-const isRequestQuotesPath = (pathname: string) =>
-  pathname.startsWith('/request-quotes') || pathname.includes('/quotes')
+const isPurchaseQuotesPath = (pathname: string) =>
+  (pathname.startsWith('/request-quotes') || pathname.includes('/quotes')) && !pathname.includes('/orders')
+
+const isPurchaseOrdersPath = (pathname: string) =>
+  pathname.startsWith('/purchase-orders') || pathname.includes('/quotes/orders')
+
+const isPurchaseReceiptsPath = (pathname: string) => pathname.startsWith('/purchase-receipts')
 
 export const sidebarMenus: SidebarMenu[] = [
-  {
-    key: 'home',
-    label: 'Home',
-    icon: Home,
-    href: '/dashboard',
-  },
   {
     key: 'items',
     label: 'Items',
@@ -40,9 +39,13 @@ export const sidebarMenus: SidebarMenu[] = [
   {
     key: 'purchases',
     label: 'Purchases',
-    icon: ClipboardList,
+    icon: ShoppingCart,
     href: '/purchase-requests',
-    match: (pathname) => isPurchaseListPath(pathname) || isRequestQuotesPath(pathname),
+    match: (pathname) =>
+      isPurchaseListPath(pathname) ||
+      isPurchaseQuotesPath(pathname) ||
+      isPurchaseOrdersPath(pathname) ||
+      isPurchaseReceiptsPath(pathname),
     children: [
       {
         key: 'purchase-requests',
@@ -51,29 +54,47 @@ export const sidebarMenus: SidebarMenu[] = [
         match: isPurchaseListPath,
       },
       {
-        key: 'request-quotes',
-        label: 'Request quotes',
+        key: 'purchase-quotes',
+        label: 'Purchase quotes',
         href: '/request-quotes',
-        match: isRequestQuotesPath,
+        match: isPurchaseQuotesPath,
+      },
+      {
+        key: 'purchase-orders',
+        label: 'Purchase orders',
+        href: '/purchase-orders',
+        match: isPurchaseOrdersPath,
+      },
+      {
+        key: 'purchase-receipts',
+        label: 'Purchase receipts',
+        href: '/purchase-receipts',
+        match: isPurchaseReceiptsPath,
       },
     ],
   },
   {
     key: 'warehouses',
-    label: 'Warehouses',
+    label: 'Warehouse',
     icon: Warehouse,
     href: '/warehouses',
   },
   {
-    key: 'space',
-    label: 'Space',
-    icon: MapPin,
-    href: '/space',
+    key: 'spaces',
+    label: 'Spaces',
+    icon: Share2,
+    href: '/spaces',
+  },
+  {
+    key: 'vendors',
+    label: 'Vendors',
+    icon: Users,
+    href: '/vendors',
   },
   {
     key: 'people',
     label: 'People',
-    icon: Users,
+    icon: User,
     href: '/people',
   },
 ]

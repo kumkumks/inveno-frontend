@@ -12,7 +12,7 @@ export function fieldMessage(value: unknown): string | undefined {
 
 export function formatApiError(error: unknown): string {
   const ax = error as AxiosError<Record<string, unknown>>;
-  const data = ax.response?.data;
+  const data = ax.response?.data;  
   if (!data) return ax.message || 'Request failed';
   if (typeof Blob !== 'undefined' && data instanceof Blob) {
     return ax.message || 'Request failed';
@@ -23,7 +23,7 @@ export function formatApiError(error: unknown): string {
   if (Array.isArray(data.non_field_errors)) {
     return (data.non_field_errors as string[]).join(' ');
   }
-
+ 
   const parts: string[] = [];
   for (const [field, msgs] of Object.entries(data)) {
     if (Array.isArray(msgs)) parts.push(`${field}: ${(msgs as string[]).join(', ')}`);

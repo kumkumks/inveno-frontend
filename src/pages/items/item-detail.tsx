@@ -26,7 +26,7 @@ function actionStyle(kind: ItemActivityKind) {
         return { label: 'Item edit', pill: 'bg-neutral-900 text-white', Icon: Pencil }
     }
     return { label: 'Incoming', pill: 'bg-[#e7f6e4] text-[#3d9a4a]', Icon: ArrowDownLeft }
-}
+} 
 
 const Item_detail = () => {
     const { slug } = useParams()
